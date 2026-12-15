@@ -1,6 +1,6 @@
 # Hi, I'm Ivan 👋
 
-I'm a student at the **University of Queensland** in Brisbane. I like building things end to end, from training ML models to shipping the web app people actually use.
+I'm a recent graduate from **University of Queensland** in Brisbane. I like building things end to end, from training ML models to shipping the web app people actually use.
 
 - 🛠️ Recently built **[Legwork](https://github.com/legwork-tanda/mono)** with a team at the Tanda hackathon
 - 🌱 Interested in computer vision, applied ML, and full-stack development
